@@ -24,7 +24,7 @@ HELLO!! :DD (YES. MY GITHUB IS VERY BAD.)
 
     Hero (Omori) except 4 being a cook,,i suck at cooking bru.,. Daisuke (mouthwashing), JOE TAZUNA! (your turn to die), Poison Sonic exe (sonic originals), 
                                       
-                                     sans (Undertale), Infected (Regretevator) finn (dandys world) and Sprout! 
+                      Sam (Stardew valley), sans (Undertale), Infected (Regretevator) finn (dandys world) and Sprout! 
                        ALSO IF YOURE ONE OF THESE KINNIes.,. YALL R LIKE SO COOOOOLL SO ITD BE AN HONOR IF U INT ME!!
 
                HONORABLE MENTIONED! MY COOLIO AND AWESOME FRIENDS: KOLLIE, FLEET, AND TAILS. GO CHECK EM OUT THEYRE VERY AMAZING!
