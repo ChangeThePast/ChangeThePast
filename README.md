@@ -1,4 +1,9 @@
 <p align="center">
+  $\color{lightblue}{\textbf{I'm THE silver the hedgehog!!}}$
+</p>
+
+
+<p align="center">
   <img width="657" height="828" alt="Untitled315_20261225165305" src="https://github.com/user-attachments/assets/855d6851-c7c3-4cf7-ac38-081a741eea56" />
 </p>
 
