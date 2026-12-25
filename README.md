@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  $\color{lightblue}{\textsf{4 ponytown purposes only!! ' c+h n w2i (preferably) :D}}$
+  $\color{lightblue}{\textsf{4 ponytown purposes only!! ' c+h n w2i-preferably :D }}$
 </p>
 
 <p align="center">
